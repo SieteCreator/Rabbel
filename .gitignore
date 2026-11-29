@@ -7,3 +7,6 @@ android/.gradle/
 
 deliverables/
 *.apk.tmp
+
+# Progetto sandbox Master Sandwich (replica indipendente di Rabel)
+/MasterSandwich/
